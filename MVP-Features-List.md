@@ -17,6 +17,7 @@
 
 ## 4. Hosting on Heroku
 
+
 ## 5. Search Event 
 - Logged-in user can search any event by keywords 
 
