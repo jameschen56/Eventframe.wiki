@@ -41,8 +41,12 @@
 # Registration/Tickets
 * As an authorized user, I want to be able to register for free events.
 * As an authorized user, I want to purchase tickets with different pricing options.
-* As an authorized user, I can cancel the registration. 
+* As an authorized user, I can cancel the registration of an event. 
+
+# Likes
+* As an authorized user, I can like the event on event detail page. 
+* As an authorized user, I can unlike the event on event detail page. 
 
 # Search Bar/API Google Map
-* As any user, I want to see a search bar at the top of the site, so that I can easily search for any specific event.
+* As an unathorized user, I want to see a search bar at the top of the site, so that I can easily search for any specific event.
 * As an unathorized user, I can checkout the accurate location from the Google Map in the event detail page.
