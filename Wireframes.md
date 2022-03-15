@@ -7,3 +7,7 @@
 ## Landing Page 
 ![landing_page](https://user-images.githubusercontent.com/87781597/158399037-ea76ed67-3118-4bac-bf44-49457ce05566.png)
 
+## Event Detail Page
+![landing_page](https://user-images.githubusercontent.com/87781597/158452260-5efccaa5-e77a-402a-abd5-cad55a6b82fc.png)
+
+
