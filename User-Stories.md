@@ -34,10 +34,11 @@
         * So that I can easily log out to keep my information secure.
 
 # Events
-* As an unauthorized user, I want to be able to view events and filtered them by categories.
-* As an unauthorized user, I want to be able to click event-card and go to event detail page.
-* As an authorized user, I want to be able to edit the event that I've created.
-* As an authorized user, I want to be able to delete the event that I've created.
+* C: As an authorized user, I want to be able to create an event.
+* R: As an unauthorized user, I want to be able to view events and filtered them by categories.
+* R: As an unauthorized user, I want to be able to click event-card and go to event detail page.
+* U: As an authorized user, I want to be able to edit the event that I've created.
+* D: As an authorized user, I want to be able to delete the event that I've created.
 
 # Registration/Tickets
 * As an authorized user, I want to be able to register for free events.
