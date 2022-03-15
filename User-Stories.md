@@ -33,7 +33,7 @@
       * I can log out of my account and be redirected to a page displaying recent Mangas.
         * So that I can easily log out to keep my information secure.
 
-#Events
+# Events
 * As an unthorized, I want to be able to view events and filtered them by categories.
 * As an authorized user, I want to be able to click event-card and go to event detail page.
 * As an authorized user, I want to be able to edit and delete the event that I've created.
