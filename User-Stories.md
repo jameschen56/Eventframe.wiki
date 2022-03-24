@@ -35,10 +35,16 @@
 
 # Events
 * C: As an authorized user, I want to be able to create an event.
-* R: As an unauthorized user, I want to be able to view events and filtered them by categories.
+* R: As an unauthorized user, I want to be able to view events and filtered them by categories (bonus categories).
 * R: As an unauthorized user, I want to be able to click event-card and go to event detail page.
 * U: As an authorized user, I want to be able to edit the event that I've created.
 * D: As an authorized user, I want to be able to delete the event that I've created.
+
+## Reviews
+* C: As an authorized user, I want to click an "add your review" button, so that I can add reviews on a specific event.
+* R: As any user, I want to be able to see a list of reviews on events so I can see how other users rate the event.
+* U: As an authorized user, I want to click an "edit your review" button, so that I can edit my reviews on a specific event as needed.
+* D:As an authorized user, I want to click a "delete your review" button, so that I can delete my reviews on a specific event as needed.
 
 # Registration/Tickets
 * As an authorized user, I want to be able to register for free events.
