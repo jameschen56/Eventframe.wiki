@@ -10,6 +10,12 @@
 - Logged-in user can edit his/her own event
 - Logged-in user can delete his/her own event
 
+## 3. Reviews (full crud)
+- Any user can view reviews 
+- Logged-in user can create review 
+- Logged-in user can edit his/her own review
+- Logged-in user can delete his/her own review
+
 ## 3. Tickets 
 - Logged-in user can register any event 
 - Logged-in user can cancel any event they've registed
